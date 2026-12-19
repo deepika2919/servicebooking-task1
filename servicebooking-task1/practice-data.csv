@@ -1,0 +1,7 @@
+id,service_name,category,price_inr,duration_mins,rating,availability,description
+SVC-101,Full Home Deep Cleaning,Cleaning,2499,180,4.8,Available Today,Room-by-room cleaning including kitchen degreasing and bathroom descaling.
+SVC-102,AC Split Service & Gas Check,Appliance Repair,699,60,4.7,Available Today,Foam-jet coil cleaning, drain pipe flushing, and cooling check.
+SVC-103,Bathroom Deep Cleaning,Cleaning,599,45,4.6,Tomorrow Morning,Hard-water stain removal, tile scrubbing, and disinfection.
+SVC-104,RO Water Purifier Servicing,Appliance Repair,499,45,4.9,Available Today,Pre-filter cleaning, TDS check, and membrane inspection.
+SVC-105,Electrician Safety Audit,Electrical,399,40,4.5,Available Today,MCB load check, earthing test, and socket polarity verification.
+SVC-106,Pest Control (2 BHK),Pest Control,1199,90,4.7,Tomorrow Afternoon,Odourless gel and spray treatment for cockroaches and ants.

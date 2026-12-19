@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickServe - Home Service Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#services" class="skip-link">Skip to services</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">QuickServe</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Book Home Services</h1>
+      <p>Check transparent prices and pick a demo slot. (Synthetic practice data)</p>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="Search services..." aria-label="Search services">
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="All">All Categories</option>
+        </select>
+      </div>
+
+      <p id="statusText" class="status-text" aria-live="polite"></p>
+    </section>
+
+    <section id="services" class="service-grid" aria-label="Available services">
+      <!-- Cards rendered by script.js -->
+    </section>
+
+    <section id="how-it-works" class="info-section">
+      <h2>How it works</h2>
+      <ol>
+        <li>Search or filter services by category.</li>
+        <li>Click <strong>Book Now</strong> on any card.</li>
+        <li>Fill in a demo name, date, and slot to confirm.</li>
+      </ol>
+    </section>
+  </main>
+
+  <dialog id="bookingModal" aria-labelledby="modalTitle">
+    <h2 id="modalTitle">Book Service</h2>
+    <p id="modalPriceInfo" class="muted-text"></p>
+
+    <form id="bookingForm">
+      <label for="customerName">Name (use a demo name)</label>
+      <input type="text" id="customerName" required placeholder="e.g. Arun Kumar">
+
+      <label for="serviceDate">Preferred Date</label>
+      <input type="date" id="serviceDate" required>
+
+      <label for="timeSlot">Time Slot</label>
+      <select id="timeSlot" required>
+        <option value="">Choose a slot</option>
+        <option value="9:00 AM - 11:00 AM">9:00 AM - 11:00 AM</option>
+        <option value="12:00 PM - 2:00 PM">12:00 PM - 2:00 PM</option>
+        <option value="4:00 PM - 6:00 PM">4:00 PM - 6:00 PM</option>
+      </select>
+
+      <p id="formMessage" role="status" aria-live="polite"></p>
+
+      <div class="modal-buttons">
+        <button type="submit" class="btn-primary">Confirm</button>
+        <button type="button" id="closeModalBtn" class="btn-secondary">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>QuickServe Practice Project | Swynex Web Development Internship (Task 01)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
